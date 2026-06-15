@@ -1,0 +1,24 @@
+{
+  "base_url": "http://127.0.0.1:4000",
+  "default_limit": 20,
+  "default_page": 1,
+  "timeout": 30,
+  "groups": [
+    {
+      "group": "AI research",
+      "feeds": [
+        {
+          "feed_id": "MP_WXS_123456789",
+          "account_name": "Example Official Account",
+          "limit": 20
+        }
+      ]
+    },
+    {
+      "group": "Industry watches",
+      "feed_ids": [
+        "MP_WXS_987654321"
+      ]
+    }
+  ]
+}
